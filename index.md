@@ -9,7 +9,7 @@ author_profile: true
 I am a **co-founder of a startup in stealth**, building **physical AI** that connects AI agents with robots, scientific instruments, and other connected devices. I am also a **Research Affiliate at Yale University**, a **Robotic Lab Advisor at Harvard University**, and an **MBA candidate at Carnegie Mellon University’s Tepper School of Business** (expected **May 2028**).
 {: .lede}
 
-I earned my **Ph.D. in Robotics Engineering** from **Worcester Polytechnic Institute (WPI)** in 2022, advised by Prof. [Jie Fu](https://fujie.ece.ufl.edu/). My research lies at the intersection of **reinforcement learning**, **stochastic optimal control**, **game theory**, and **formal methods**: giving robots high-level task specifications and returning policies with provable guarantees. Before my Ph.D., I completed M.S. degrees in Robotics Engineering and Computer Science at WPI (advised by Prof. [Michael A. Gennert](https://web.cs.wpi.edu/~michaelg/)), and a B.E. in Information Security alongside a B.A. in English Language and Literature at **Harbin Institute of Technology**.
+I earned my **Ph.D. in Robotics Engineering** from **Worcester Polytechnic Institute (WPI)** in 2022, advised by Prof. [Jie Fu](https://fujie.ece.ufl.edu/). My research lies at the intersection of **reinforcement learning**, **stochastic optimal control**, **game theory**, and **formal methods**: giving robots high-level task specifications and returning policies with provable guarantees. I also hold M.S. degrees in Robotics Engineering and Computer Science from WPI (advised by Prof. [Michael A. Gennert](https://web.cs.wpi.edu/~michaelg/)), and a B.E. in Information Security alongside a B.A. in English Language and Literature from **Harbin Institute of Technology**. Dates and details are on the [Education](/education/) page.
 
 Recent Updates
 ----
@@ -70,14 +70,14 @@ Recent Updates
   <span class="updates__date">Jan 2019</span>
   <span><span aria-hidden="true">🏛️</span> Began a term as President of the WPI <a href="https://www.facebook.com/WPIGSG/">Graduate Student Government</a> (through May 2020).</span>
 
+  <span class="updates__date">Nov 2018</span>
+  <span><span aria-hidden="true">🎉</span> Journal paper <a href="https://doi.org/10.1109/MITS.2018.2879224">Building an autonomous lane keeping simulator using real-world data and end-to-end learning</a> published in <i>IEEE Intelligent Transportation Systems Magazine</i>.</span>
+
   <span class="updates__date">Sep 2018</span>
   <span><span aria-hidden="true">🎤</span> Attended <a href="https://pdo.princeton.edu/">Princeton Day of Optimization</a>.</span>
 
   <span class="updates__date">Apr 2018</span>
   <span><span aria-hidden="true">📚</span> Two chapters on Team WPI-CMU's approach — <a href="https://doi.org/10.1007/978-3-319-74666-1_8">Achieving reliable humanoid robot operations in the DARPA Robotics Challenge</a> and <a href="https://doi.org/10.1007/978-3-319-74666-1_17">What happened at the DARPA Robotics Challenge Finals</a> — published in <i>The DARPA Robotics Challenge Finals: Humanoid Robots to the Rescue</i> (Springer).</span>
-
-  <span class="updates__date">Jan 2018</span>
-  <span><span aria-hidden="true">🎉</span> Journal paper <a href="https://doi.org/10.1109/MITS.2018.2879224">Building an autonomous lane keeping simulator using real-world data and end-to-end learning</a> published in <i>IEEE Intelligent Transportation Systems Magazine</i>.</span>
 
   <span class="updates__date">May 2017</span>
   <span><span aria-hidden="true">🎤</span> Presented <a href="https://ieeexplore.ieee.org/abstract/document/7989157">Sampling-based approximate optimal temporal logic planning</a> at ICRA 2017, Singapore.</span>

@@ -53,7 +53,7 @@ excerpt: "Academic service, leadership and honors of Lening Li: journal and conf
 
 ## Honors
 
-- Tepper Professional Development Fund, Carnegie Mellon University (2026): approved April 9 and September 30.
+- Tepper Professional Development Fund, Carnegie Mellon University (2026, awarded twice)
 - Tepper School Online Hybrid MBA Scholarship, Carnegie Mellon University (2025)
 - Alex F. Backlin Fund Scholarship, WPI (2021)
 - Travel Grant Award, Lehigh University (2019)

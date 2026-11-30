@@ -43,7 +43,7 @@ feature_row:
 excerpt: "Research by Lening Li: Kinex and agentic AI for robotics, reinforcement learning and optimal control under temporal-logic specifications, hypergames for cyber-physical security, anytime motion planning, and the DARPA Robotics Challenge."
 ---
 
-My research combines **reinforcement learning**, **stochastic optimal control**, **game theory**, and **formal methods** to synthesize robot policies under high-level task specifications, with formal guarantees under stated model assumptions. My industry work focuses on production motion planning, control, state estimation, and teleoperation for warehouse robots. These are complementary parts of my experience; the production systems are not claimed to implement the formally guaranteed research methods.
+My research combines **reinforcement learning**, **stochastic optimal control**, **game theory**, and **formal methods** to synthesize robot policies under high-level task specifications, with formal guarantees under stated model assumptions. My industry work focuses on production motion planning, control, state estimation, and teleoperation for warehouse robots.
 
 {% include figure image_path="/assets/diagrams/research-overview.svg" alt="Research overview: reinforcement learning, optimal control, game theory, and formal methods supporting policy synthesis under temporal-logic specifications" caption="Research at a glance." %}
 

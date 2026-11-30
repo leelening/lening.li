@@ -34,6 +34,7 @@ ol.bibliography > li::marker { font-family: $sans-serif; font-size: .82em; font-
 /* Citations (Publications and the research pages' Outcomes lists): let long DOI URLs
    wrap, otherwise they widen the page on phones and the masthead stretches with it. */
 .page__content ol > li { overflow-wrap: break-word; }
+.bib-note { font-style: italic; color: $ink-2; }
 
 /* Misc */
 .page__content iframe { max-width: 100%; }

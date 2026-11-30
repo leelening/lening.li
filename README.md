@@ -7,7 +7,7 @@ GitHub Pages by the workflow in `.github/workflows/jekyll.yml`.
 
 | Path | What it is |
 |---|---|
-| `index.md`, `research.md`, `publications.md`, `education.md`, `travel.md`, `contact.md`, `cv.md` | Site pages (top-level, directory-style permalinks) |
+| `index.md`, `experience.md`, `cv.md`, `research.md`, `publications.md`, `teaching.md`, `service.md`, `travel.md`, `misc.md`, `education.md` | Site pages (top-level, directory-style permalinks); `education.md` is not in the menu and is linked from the About page |
 | `_research/` | Research project pages (collection, rendered at `/research/<slug>/`) |
 | `_bibliography/references.bib` | Publications, rendered by [jekyll-scholar](https://github.com/inukshuk/jekyll-scholar) (APA) |
 | `files/cv/` | **Git submodule** → [leelening/curriculum_vitae](https://github.com/leelening/curriculum_vitae) (LaTeX sources). The deploy workflow pulls its latest `main`, compiles `CV_English.tex` and `cv_Chinese.tex`, and publishes only the two PDFs |

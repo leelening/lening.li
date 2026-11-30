@@ -2,6 +2,7 @@
 ---
 <div class="bib-entry">
   {{ reference }}
+  {% if entry.note %}<span class="bib-note">({{ entry.note }})</span>{% endif %}
   {% if entry.pdf %}<a class="btn btn--small btn--inverse" href="{{ entry.pdf }}">PDF</a>{% endif %}
   <details class="bib-details">
     <summary>BibTeX</summary>
