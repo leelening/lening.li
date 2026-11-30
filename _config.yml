@@ -3,8 +3,8 @@ locale                   : "en-US"
 title                    : "Lening Li"
 title_separator          : "-"
 name                     : "Lening Li"
-tagline                  : "Researcher · Engineer · MBA Candidate"
-description              : "Personal website of Lening Li, PhD — researcher in reinforcement learning, robotics, and control; Research Affiliate at Yale University, Robotic Lab Advisor at Harvard University, and MBA candidate at Carnegie Mellon University."
+tagline                  : "Co-founder · Roboticist · MBA Candidate"
+description              : "Lening Li (郦乐宁): co-founder building physical AI in stealth, robotics Ph.D., Yale Research Affiliate, Harvard Robotic Lab Advisor, and CMU Tepper MBA candidate."
 url                      : "https://lening.li"
 baseurl                  : ""
 repository               : "leelening/lening.li"
@@ -22,8 +22,10 @@ author:
   employer         : "Yale University · Harvard University · CMU Tepper"
   email            : "leningli@outlook.com"
   googlescholar    : "https://scholar.google.com/citations?user=KWUJ10wAAAAJ"
+  orcid            : "https://orcid.org/0000-0002-8321-1254"
   github           : "leelening"
   linkedin         : "lening-li"
+  twitter          : "LeeLening"
 
 # Visitor map in the sidebar. provider: "clustrmaps" (the old site's counter, so its history
 # carries over; plain image, no script) or "mapmyvisitors" (script widget). Empty id hides it.

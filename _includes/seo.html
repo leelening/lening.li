@@ -116,7 +116,7 @@
     "url": {{ seo_url | jsonify }},
     {% if site.og_image %}"image": {{ site.og_image | prepend: "/images/" | prepend: seo_url | jsonify }},{% endif %}
     "email": {{ site.author.email | prepend: "mailto:" | jsonify }},
-    "jobTitle": ["Research Affiliate", "Robotic Lab Advisor"],
+    "jobTitle": ["Co-founder", "Research Affiliate", "Robotic Lab Advisor"],
     "affiliation": [
       { "@type": "CollegeOrUniversity", "name": "Yale University" },
       { "@type": "CollegeOrUniversity", "name": "Harvard University" },
@@ -128,8 +128,10 @@
     ],
     "sameAs": [
       {{ site.author.googlescholar | jsonify }},
+      {{ site.author.orcid | jsonify }},
       {{ site.author.github | prepend: "https://github.com/" | jsonify }},
-      {{ site.author.linkedin | prepend: "https://www.linkedin.com/in/" | jsonify }}
+      {{ site.author.linkedin | prepend: "https://www.linkedin.com/in/" | jsonify }},
+      {{ site.author.twitter | prepend: "https://x.com/" | jsonify }}
     ]
   }
 </script>
