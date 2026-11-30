@@ -62,7 +62,7 @@ Recent Updates
   <span><span aria-hidden="true">🎤</span> Presented <a href="https://doi.org/10.1109/CDC40024.2019.9029959">Topological approximate dynamic programming under temporal logic constraints</a> at the <a href="https://cdc2019.ieeecss.org/">58th IEEE Conference on Decision and Control (CDC 2019)</a>, Nice, France.</span>
 
   <span class="updates__date">Oct 2019</span>
-  <span><span aria-hidden="true">🎤</span> Attended <a href="https://sung.seas.upenn.edu/nerc-penn/">NERC 2019</a> at the University of Pennsylvania and the <a href="https://wordpress.lehigh.edu/robotics/2019/10/09/robotics-workshop/">Robot Learning Workshop</a> at Lehigh University (travel grant).</span>
+  <span><span aria-hidden="true">🎤</span> Attended <a href="https://sung.engineering.upenn.edu/nerc-penn/">NERC 2019</a> at the University of Pennsylvania and the <a href="https://wordpress.lehigh.edu/robotics/2019/10/09/robotics-workshop/">Robot Learning Workshop</a> at Lehigh University (travel grant).</span>
 
   <span class="updates__date">Jul 2019</span>
   <span><span aria-hidden="true">🎤</span> Presented <a href="https://ieeexplore.ieee.org/abstract/document/8815215">Approximate dynamic programming with probabilistic temporal logic constraints</a> at <a href="https://acc2019.a2c2.org/">ACC 2019</a>, Philadelphia.</span>
