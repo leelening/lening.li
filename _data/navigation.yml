@@ -13,7 +13,5 @@ main:
     url: /teaching/
   - title: "Service"
     url: /service/
-  - title: "Travel"
-    url: /travel/
   - title: "Misc"
     url: /misc/

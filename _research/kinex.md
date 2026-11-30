@@ -14,7 +14,7 @@ header:
 [GitHub](https://github.com/stacx-lab/kinex){: .btn}
 [Documentation](https://stacx-lab.github.io/kinex/docs/){: .btn}
 
-{% include figure image_path="/images/teasers/kinex.svg" alt="Kinex logo" width="420" %}
+{% include figure image_path="/images/teasers/kinex.svg" alt="Kinex logo" class="figure--logo" %}
 
 ## From instructions to robot actions
 

@@ -6,9 +6,7 @@ author_profile: true
 excerpt: "Teaching and mentoring by Lening Li: WPI robotics and computer-vision courses, Harvard research advising, and VEX / FIRST robotics coaching."
 ---
 
-I used to be a bad student who lacked interest in pursuing knowledge, until my middle-school teacher changed my life fundamentally and I became hungry to learn. That is why I believe a teacher has the choice and the power to do much more than merely teach the course material. Teaching is not the passive delivery of what students should know; it should motivate students to learn actively and think reflectively. And learning is not mechanically memorizing information — it is digesting it into one's own knowledge, ultimately in order to solve problems.
-
-I think of a course as a pirate ship setting out for the ultimate treasure: the instructor is the captain, the students are the sailors, and the goals are made clear before leaving port. The captain motivates, trains, and sometimes pushes the crew through lectures, labs, and final projects; the sailors follow instructions, work as a team, and think reflectively about the problems that come up — because without everyone's enthusiasm and hard work, nobody reaches the destination by the end of the semester. In practice that means a survey and a quick review at the start so everyone is on the same page, a "muddiest point" check after each lecture, groups built from complementary strengths, rubrics released the day an assignment goes out, assessment weighted toward labs and projects, and recorded lectures and extended readings that hint at current research. And, as the old Chinese saying goes, *live and learn*: I keep sharpening my own teaching so that I can be a teacher who not only delivers knowledge but inspires students.
+A middle-school teacher turned me from an indifferent student into an eager one, so I teach to make students want to learn, not only to cover the material. In practice that means clear goals from the first day, a “muddiest point” check after each lecture, teams built from complementary strengths, rubrics released with each assignment, and grades weighted toward labs and projects.
 
 ## Courses
 

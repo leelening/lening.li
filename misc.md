@@ -25,7 +25,7 @@ feature_row:
     url: https://leelening.github.io/pddl_parser/
     btn_label: "View project"
     btn_class: "btn--primary"
-excerpt: "A searchable list of classic computer science and robotics books, and side projects by Lening Li: LineupIQ, MulVAL to PDDL, and PDDL Parser."
+excerpt: "A searchable list of classic computer science and robotics books, side projects by Lening Li (LineupIQ, MulVAL to PDDL, PDDL Parser), and a map of places travelled."
 ---
 
 ## Books
@@ -38,3 +38,8 @@ Built outside of research and work.
 
 {% include feature_row type="left" %}
 
+## Travel
+
+Places I have been — for conferences, collaborations, and the occasional detour.
+
+<iframe title="Map of places Lening Li has travelled" src="https://www.google.com/maps/d/embed?mid=1mPxrGmrqmegurNBm9nqcHp1WHrs5xNI5&ll=30,0&z=2" width="100%" height="560" style="border:0;" loading="lazy"></iframe>

@@ -14,16 +14,15 @@
 }
 
 /* Logos are not figures: no mount, border or padding (the theme frames every content image) */
-.page__content .sponsor img,
-.page__content h2 img,
-.page__content h3 img { background: transparent; border: 0; padding: 0; box-shadow: none; }
+.page__content .sponsor img { background: transparent; border: 0; padding: 0; box-shadow: none; }
 
 /* Funding logos */
-.sponsor-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 1.25em; margin: 1em 0 2em; }
+.sponsor-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: 1.25em; margin: 1em 0 2em; }
 .sponsor { margin: 0; text-align: center; display: flex; flex-direction: column; align-items: center; }
 .sponsor img, .sponsor__fallback { height: 92px; width: auto; max-width: 100%; object-fit: contain; display: block; margin: 0 auto .6em; }
 .sponsor__fallback { display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 1.5em; color: $accent; font-family: $sans-serif; }
 .sponsor figcaption { font-family: $sans-serif; font-style: normal; font-size: .72em; color: $ink-3; line-height: 1.35; }
+@media screen and (max-width: 599px) { .sponsor img { height: 64px; } }
 
 /* jekyll-scholar bibliography */
 ol.bibliography { list-style: decimal; padding-left: 2em; margin: .6em 0 1.8em; }
@@ -38,6 +37,12 @@ ol.bibliography > li::marker { font-family: $sans-serif; font-size: .82em; font-
 
 /* Misc */
 .page__content iframe { max-width: 100%; }
+/* Pages that open with a section heading: no extra gap under the title */
+.page__content > h2:first-child { margin-top: 0; }
+/* A logo shown as a figure (Kinex): natural size, not the full column width */
+.page__content .figure--logo img { width: auto; max-width: min(100%, 320px); }
+/* Wide diagrams are unreadable on phones, and the text around them says the same thing */
+@media screen and (max-width: 599px) { .figure--wide { display: none; } }
 details > summary { cursor: pointer; }
 
 /* Buttons: hairline outline, small caps, accent on hover — no gray slabs */
@@ -98,15 +103,7 @@ details > summary { cursor: pointer; }
   .cv-frame, .cv-tabs { display: none; }
   .cv-mobile { display: flex; flex-wrap: wrap; gap: .6em; margin: 1em 0 .5em; }
 }
-@media screen and (max-width: 1023px) { .visitor-map { display: none; } }
 .cv-note { font-family: $sans-serif; font-size: .72em; color: $ink-3; margin-top: .75em; }
-
-/* Visitor map at the foot of the rail */
-.visitor-map { order: 99; margin-top: 1.25em; padding-top: 1em; border-top: 1px solid $rule-2; }
-.visitor-map__label { display: block; font-family: $sans-serif; font-size: .66em; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: $ink-3; margin-bottom: .5em; }
-.visitor-map img, .visitor-map a { display: block; max-width: 100%; border: 0 !important; padding: 0 !important; background: transparent !important; }
-.visitor-map { max-width: 100%; overflow: hidden; flex-shrink: 0; } /* flex-shrink: 0 — the rail is a flex column; without it a short window squashes this block instead of letting the rail scroll to it */
-.visitor-map > div, .visitor-map canvas, .visitor-map iframe, .visitor-map svg { max-width: 100% !important; }
 
 /* Earlier updates, folded */
 .updates-earlier { margin: -.5em 0 2em; }
@@ -316,8 +313,6 @@ body { padding-bottom: 2em; }
 
 /* Utilities that replace former inline styles */
 .indent { margin-left: 20px; }
-.edu-logo { height: 50px; vertical-align: middle; margin-left: 10px; }
-.edu-logo--sm { height: 34px; }
 .u-capitalize { text-transform: capitalize; }
 .page__citation { font-size: smaller; }
 

@@ -5,9 +5,6 @@ title: Experience
 excerpt: "Entrepreneurship, research, and industry experience of Lening Li: co-founder of a startup in stealth, Yale University, Harvard University, Symbotic, and Berkshire Grey."
 ---
 
-I am a **co-founder of a startup in stealth**, building **physical AI** that connects AI agents with robots, scientific instruments, and other connected devices. My background spans robotics research and production systems, including planning, control, and teleoperation at **Symbotic** and robotic grasping at **Berkshire Grey**.
-{: .lede}
-
 ## Startup in Stealth
 <div class="indent" markdown="1">
 **Co-Founder**<br>

@@ -7,14 +7,14 @@ excerpt: "Publications by Lening Li — conference and journal papers on tempora
 
 {% include scholar-metrics.html %}
 
-Jump to: [Conferences](#conference) · [Journals](#journal) · [Preprints](#draft) · [Book chapters](#book) · [Theses](#thesis)
+Jump to: [Conferences](#conferences) · [Journals](#journals) · [Preprints](#draft) · [Book chapters](#book) · [Theses](#thesis)
 
-## Conference
+## Conferences
 {: .pub-section .pub-conf}
 
 {% bibliography -q @inproceedings  %}
 
-## Journal
+## Journals
 {: .pub-section .pub-journal}
 
 {% bibliography -q @article %}

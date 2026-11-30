@@ -30,9 +30,7 @@ excerpt: "Academic service, leadership and honors of Lening Li: journal and conf
 
 **Memberships**
 
-- IEEE
-- IEEE Young Professionals
-- IEEE Robotics and Automation Society
+- IEEE, including Young Professionals and the Robotics and Automation Society
 - Alpha Chapter of Rho Beta Epsilon (robotics honor society), WPI
 
 ## Leadership
@@ -44,7 +42,7 @@ excerpt: "Academic service, leadership and honors of Lening Li: journal and conf
 - Led the organization's governance and served as the primary liaison between the graduate student body and the university administration.
 - Partnered with the Graduate Studies Office to escalate housing concerns directly to the Board of Trustees.
 - Served on the Provost Search Committee and provided formal recommendations.
-- WPI's [profile of the Class of 2020](https://www.wpi.edu/news/gsg-president-fondly-recalls-graduate-class-2020) has a few words from that year.
+- Featured in WPI's [profile of the Class of 2020](https://www.wpi.edu/news/gsg-president-fondly-recalls-graduate-class-2020).
 
 **Volunteer, Lhasa Welfare Center for Children** — *Jul – Sep 2013*
 
