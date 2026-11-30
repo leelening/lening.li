@@ -31,7 +31,7 @@ Recent Updates
   <span><span aria-hidden="true">🎓</span> Started the MBA program at <a href="https://www.cmu.edu/">Carnegie Mellon University</a> (Tepper School of Business).</span>
 
   <span class="updates__date">May 2025</span>
-  <span><span aria-hidden="true">🏆</span> Team 10102Z (<a href="https://www.vincisteam.com">Vinci STEAM</a>), which I coach, won the Middle School World Championship at <a href="https://www.vincisteam.com/post/global-stage-vinci-pride-vinci-steam-dominates-vex-worlds">VEX Worlds 2025</a> in Dallas.</span>
+  <span><span aria-hidden="true">🏆</span> Team 10102Z (<a href="https://www.vincisteam.com">Vinci STEAM</a>), which I coach, won the Middle School World Championship at VEX Worlds 2025 in Dallas.</span>
 
 </div>
 
@@ -80,7 +80,7 @@ Recent Updates
   <span><span aria-hidden="true">🎉</span> Journal paper <a href="https://doi.org/10.1109/MITS.2018.2879224">Building an autonomous lane keeping simulator using real-world data and end-to-end learning</a> published in <i>IEEE Intelligent Transportation Systems Magazine</i>.</span>
 
   <span class="updates__date">May 2017</span>
-  <span><span aria-hidden="true">🎤</span> Presented <a href="https://ieeexplore.ieee.org/abstract/document/7989157">Sampling-based approximate optimal temporal logic planning</a> at <a href="https://icra2017.org/">ICRA 2017</a>, Singapore.</span>
+  <span><span aria-hidden="true">🎤</span> Presented <a href="https://ieeexplore.ieee.org/abstract/document/7989157">Sampling-based approximate optimal temporal logic planning</a> at ICRA 2017, Singapore.</span>
 
   <span class="updates__date">Mar 2017</span>
   <span><span aria-hidden="true">🎉</span> Journal paper <a href="https://doi.org/10.1002/rob.21685">Team WPI-CMU: Achieving reliable humanoid behavior in the DARPA Robotics Challenge</a> published in the <i>Journal of Field Robotics</i>.</span>

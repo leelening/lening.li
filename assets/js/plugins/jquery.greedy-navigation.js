@@ -14,47 +14,35 @@ var breaks = [];
 
 function updateNav() {
 
-  var availableSpace = $btn.hasClass('hidden') ? $nav.width() : $nav.width() - $btn.width() - 30;
+  // Rebuild from scratch on every call: put every hidden link back in order, then
+  // move links into the dropdown one at a time until the rest fit. Moving only one
+  // link per resize left links stuck in the dropdown when the window grew in one
+  // jump (a phone rotated to landscape, a maximised browser), and the old
+  // recursion had no stopping point once every link was hidden.
+  $hlinks.children().appendTo($vlinks);
+  breaks = [];
+  $btn.addClass('hidden');
 
-  // The visible list is overflowing the nav
-  if($vlinks.width() > availableSpace) {
-
-    // Record the width of the list
-    breaks.push($vlinks.width());
-
-    // Move item to the hidden list
-    $vlinks.children('*:not(.masthead__menu-item--lg)').last().prependTo($hlinks);
-
-    // Show the dropdown btn
-    if($btn.hasClass('hidden')) {
-      $btn.removeClass('hidden');
+  if($vlinks.width() > $nav.width()) {
+    $btn.removeClass('hidden');
+    var availableSpace = $nav.width() - $btn.width() - 30;
+    var $movable = $vlinks.children('*:not(.masthead__menu-item--lg)');
+    while($movable.length && $vlinks.width() > availableSpace) {
+      // Record the width of the list, then move its last item to the dropdown
+      breaks.push($vlinks.width());
+      $movable.last().prependTo($hlinks);
+      $movable = $movable.slice(0, -1);
     }
+  }
 
-  // The visible list is not overflowing
-  } else {
-
-    // There is space for another item in the nav
-    if(availableSpace > breaks[breaks.length-1]) {
-
-      // Move the item to the visible list
-      $hlinks.children().first().appendTo($vlinks);
-      breaks.pop();
-    }
-
-    // Hide the dropdown btn if hidden list is empty
-    if(breaks.length < 1) {
-      $btn.addClass('hidden');
-      $hlinks.addClass('hidden');
-    }
+  // Close the dropdown if nothing is left in it
+  if(breaks.length < 1) {
+    $hlinks.addClass('hidden');
+    $btn.removeClass('close').attr('aria-expanded', 'false');
   }
 
   // Keep counter updated
   $btn.attr("count", breaks.length);
-
-  // Recur if the visible list is still overflowing the nav
-  if($vlinks.width() > availableSpace) {
-    updateNav();
-  }
 
 }
 

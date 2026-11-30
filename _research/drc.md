@@ -46,7 +46,7 @@ gallery:
 
 {% include figure image_path="/assets/drc_team.jpg" alt="WPI-CMU team with the Atlas humanoid robot" caption="Team WPI-CMU with Boston Dynamics' Atlas at the DARPA Robotics Challenge Finals, 2015." %}
 
-The DARPA Robotics Challenge (DRC) sought human-supervised ground robots able to execute complex tasks in dangerous, degraded environments — disaster scenarios too hazardous for a timely human response. Trials were held in December 2013 and the Finals in June 2015; see the DRC program [archive](https://archive.darpa.mil/roboticschallenge).
+The DARPA Robotics Challenge (DRC) sought human-supervised ground robots able to execute complex tasks in dangerous, degraded environments — disaster scenarios too hazardous for a timely human response. Trials were held in December 2013 and the Finals in June 2015; see the DRC [program page](https://www.darpa.mil/research/programs/darpa-robotics-challenge).
 
 From **September 2014 to June 2015**, as a member of Team WPI-CMU, I designed a **motion planner for arm manipulation** — door opening, valve turning, tool grasping — and a **human-robot interaction interface** that improved operator situational awareness. The team finished 7th of 24.
 
