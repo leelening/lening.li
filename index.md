@@ -2,7 +2,7 @@
 layout: single
 permalink: /
 title: "Lening Li (郦乐宁)"
-excerpt: "Co-founder building physical AI in stealth, Ph.D. in Robotics Engineering, and MBA candidate at Carnegie Mellon Tepper."
+excerpt: "Lening Li (郦乐宁): co-founder building physical AI in stealth, robotics Ph.D., and CMU Tepper MBA candidate."
 author_profile: true
 ---
 
