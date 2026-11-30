@@ -51,8 +51,6 @@ breadcrumbs              : false
 words_per_minute         : 160
 future                   : true
 read_more                : "disabled"
-atom_feed:
-  hide                   : true
 
 # Reading files
 include:
@@ -121,7 +119,6 @@ timezone: America/New_York
 plugins:
   - jemoji
   - jekyll-sitemap
-  - jekyll-feed
   - jekyll-seo-tag
   - jekyll/scholar
 
