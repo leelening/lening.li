@@ -50,9 +50,9 @@ From **September 2014 to June 2015**, as a member of Team WPI-CMU, I designed a 
 
 Read [WPI’s account of Team WPI-CMU at the 2015 Finals](https://www.wpi.edu/news/darpa-third), where WARNER completed seven of eight disaster-response tasks on each day of the competition.
 
-{% include video id="BgfsxH3poCU" provider="youtube" %}
+{% include video id="BgfsxH3poCU" %}
 
-{% include video id="AvyGzqwOPSM" provider="youtube" %}
+{% include video id="AvyGzqwOPSM" %}
 
 ## Photographs
 

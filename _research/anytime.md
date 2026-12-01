@@ -11,9 +11,9 @@ Motion planning for nonlinear robotic systems is computationally intractable in 
 
 We use **importance sampling** to search efficiently for the optimal feedback policy. The algorithm supports parallel computation and anytime planning, making it a natural fit for cloud robotics and GPU-accelerated planning.
 
-{% include video id="zIt7lSJgWpc" provider="youtube" %}
+{% include video id="zIt7lSJgWpc" %}
 
-{% include video id="WkkSpqLudss" provider="youtube" %}
+{% include video id="WkkSpqLudss" %}
 
 ## Outcomes
 

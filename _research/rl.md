@@ -32,7 +32,7 @@ The goal is a **model-free reinforcement learning method for stochastic planning
 
 {% include gallery layout="half" caption="Value function approximation, the task automaton, the resulting trajectory, and convergence of the approximation error." %}
 
-{% include video id="MJRgdngLjbw" provider="youtube" %}
+{% include video id="MJRgdngLjbw" %}
 
 ## Outcomes
 

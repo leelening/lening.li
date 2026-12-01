@@ -13,7 +13,7 @@ Part of this work was carried out under the DARPA SI3-CMD program (*Serial Inter
 
 We study the solution concepts of these hypergames to design **deceptive strategies with provable mission guarantees**. Game theory for deception and counter-deception has applications in military operations, contested search and rescue, and the design of secure cyber networks — including industrial control systems — that use deception mechanisms.
 
-{% include video id="J6JVcfapAcE" provider="youtube" %}
+{% include video id="J6JVcfapAcE" %}
 
 ## Outcomes
 
