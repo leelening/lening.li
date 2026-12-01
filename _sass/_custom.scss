@@ -19,14 +19,13 @@
 /* Funding logos */
 .sponsor-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: 1.25em; margin: 1em 0 2em; }
 .sponsor { margin: 0; text-align: center; display: flex; flex-direction: column; align-items: center; }
-.sponsor img, .sponsor__fallback { height: 92px; width: auto; max-width: 100%; object-fit: contain; display: block; margin: 0 auto .6em; }
-.sponsor__fallback { display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 1.5em; color: $accent; font-family: $sans-serif; }
-.sponsor figcaption { font-family: $sans-serif; font-style: normal; font-size: .72em; color: $ink-3; line-height: 1.35; }
+.sponsor img { height: 92px; width: auto; max-width: 100%; object-fit: contain; display: block; margin: 0 auto .6em; }
+.sponsor figcaption { font-family: $sans-serif; font-style: normal; font-size: .72em; color: $ink-2; line-height: 1.35; }
 @media screen and (max-width: 599px) { .sponsor img { height: 64px; } }
 
 /* jekyll-scholar bibliography */
 ol.bibliography { list-style: decimal; padding-left: 2em; margin: .6em 0 1.8em; }
-ol.bibliography > li { margin-bottom: 1.1em; padding-left: .25em; }
+ol.bibliography > li { margin-bottom: 1.1em; padding-left: .25em; line-height: 1.5; }
 ol.bibliography > li::marker { font-family: $sans-serif; font-size: .82em; font-weight: 600; color: $accent; }
 .bib-details > summary { font-family: $sans-serif; font-size: .72em; letter-spacing: .04em; color: $ink-3; margin-top: .4em; cursor: pointer; }
 .bib-details pre { font-size: .7em; background: $panel; border: 1px solid $rule-2; }
@@ -72,9 +71,9 @@ details > summary { cursor: pointer; }
   }
 }
 .btn--primary, .page__content .btn--primary {
-  color: $accent !important;
-  border-color: $accent !important;
-  &:hover, &:focus { color: #fff !important; background: $accent !important; }
+  color: #fff !important; background: $accent !important; border-color: $accent !important;
+  &:focus { color: #fff !important; background: $accent !important; }
+  &:hover { color: #fff !important; background: darken($accent, 8%) !important; border-color: darken($accent, 8%) !important; }
 }
 .btn--inverse, .page__content .btn--inverse { color: $ink-2 !important; }
 .btn--small, .page__content .btn--small { font-size: .6em; padding: .3em .7em; margin-left: .4em; }
@@ -113,13 +112,15 @@ details > summary { cursor: pointer; }
 .updates-earlier[open] > summary::after { content: " ▴"; }
 .updates-earlier > summary:hover { color: $accent; }
 .updates-earlier[open] > summary { margin-bottom: .75em; }
+.updates-earlier > summary:focus { outline: none; box-shadow: none; }
+.updates-earlier > summary:focus-visible { border-bottom-color: $accent; }
 
 /* ==========================================================================
    Polish
    ========================================================================== */
 
 /* Type: Source Serif 4 is a variable font; keep weights honest */
-body { font-weight: 400; text-rendering: optimizeLegibility; -webkit-font-smoothing: antialiased; }
+body { font-weight: 400; text-rendering: optimizeLegibility; -webkit-font-smoothing: antialiased; padding-bottom: 2em; }
 strong, b { font-weight: 600; }
 .page__content p, .page__content li { hanging-punctuation: first; }
 
@@ -127,69 +128,32 @@ strong, b { font-weight: 600; }
 .lede { font-size: 1.12em; line-height: 1.55; color: $ink; }
 
 /* Section headings: quieter rules, more air above */
-.page__content h2 { margin-top: 2.1em; font-size: 1.32em; padding-bottom: .3em; border-bottom: 1px solid $rule-2; }
+.page__content h2 { margin-top: 2.1em; font-size: 1.32em; padding-bottom: 0; border-bottom: none; }
 .page__content h3 { margin-top: 1.6em; font-size: 1.1em; }
-.page__title { margin-bottom: 1.1em; }
 
-/* Rail: name as a small wordmark, tighter meta */
+/* Rail: name as a small wordmark */
 .author__name { letter-spacing: -.01em; }
-.author__bio { color: $ink-3; }
 
 /* Links: hairline underline that darkens on hover (already in editorial) — keep emphasis links calm */
 .page__content a:not(.btn) { text-decoration: none; }
 
-/* Cards on Research: even gutters, no heavy borders */
-.feature__item .archive__item-teaser img { border: 1px solid $rule-2; padding: 0; }
-.feature__item .archive__item-title { font-size: 1.15em; margin-top: 0; }
+/* Footer: the "Updated" line, inside the content column */
+.page__footer.site-footer { position: relative; float: none; width: auto; max-width: 880px; animation: none; margin: 3.5em 0 1.5em; padding-top: 1.2em; border-top: 1px solid $rule-2; color: $ink-3; background: transparent; font-family: $sans-serif; font-size: .72em; letter-spacing: .02em; line-height: 1.8; }
+.page__footer.site-footer::before { display: none; }
 
-/* Bibliography entries: hanging indent feel */
-ol.bibliography > li { line-height: 1.5; }
-
-/* Footer */
-.site-footer { max-width: 880px; margin: 3em 0 2em; padding-top: 1em; border-top: 1px solid $rule-2; font-family: $sans-serif; font-size: .72em; color: $ink-3; letter-spacing: .02em; }
-.site-footer a { color: $ink-3; border-bottom: none !important; text-decoration: none; }
-.site-footer a:hover { color: $accent; }
-.site-footer__sep { margin: 0 .5em; }
-@media screen and (min-width: 1024px) { .site-footer { margin-left: calc(344px + 3.5em); } }
-@media screen and (max-width: 1023px) { .site-footer { margin: 2em 1em; } }
-
-/* Tables (education/experience meta) and figures breathe */
+/* Figures */
 .page__content figure { margin: 1.6em 0 2em; }
 .page__content figcaption { font-family: $sans-serif; font-style: normal; font-size: .74em; color: $ink-3; }
 
-/* Top navigation: site name left, section links right, current section marked */
-.masthead { background: rgba(255,255,255,.96); }
-.masthead__inner-wrap { max-width: none; padding: 0 2em; }
-.masthead__menu-item--lg a { font-family: $serif; font-size: 1.05em; font-weight: 400; letter-spacing: 0; text-transform: none; color: $ink; }
-.greedy-nav .visible-links { justify-content: flex-end; }
-.greedy-nav .visible-links a { padding: 0 .9em; letter-spacing: .07em; text-transform: uppercase; color: $ink-2; }
-.greedy-nav .visible-links a:hover { color: $accent; }
-.greedy-nav .visible-links li.is-current a { color: $accent; }
 
-/* Footer inside the content column */
-.page__footer.site-footer { position: static; float: none; width: auto; animation: none; margin: 3.5em 0 1.5em; padding-top: 1em; border-top: 1px solid $rule-2; color: $ink-3; background: transparent; font-family: $sans-serif; font-size: .72em; letter-spacing: .02em; line-height: 1.8; }
-.page__footer.site-footer .page__footer-follow { margin: 0 0 .4em; }
-.page__footer.site-footer .social-icons li { display: inline-block; margin: 0 1.2em 0 0; letter-spacing: .06em; text-transform: uppercase; font-size: 1em; }
-.page__footer.site-footer .social-icons a, .page__footer.site-footer a { color: $ink-3; border-bottom: none !important; text-decoration: none; }
-.page__footer.site-footer a:hover { color: $accent; }
-.page__footer.site-footer .page__footer-copyright { font-family: $sans-serif; font-size: 1em; }
-.page__footer.site-footer .page__footer-copyright a { color: $ink-3; }
-.updates-earlier > summary:focus { outline: none; box-shadow: none; }
-.updates-earlier > summary:focus-visible { border-bottom-color: $accent; }
-
-/* Archive lists (talks, portfolio, sitemap) */
-.talkmap-lead { color: $ink-2; }
+/* Archive list (sitemap) */
 .archive .list__item { margin-bottom: 1.6em; padding-bottom: 1.2em; border-bottom: 1px solid $rule-2; }
 .archive .list__item:last-of-type { border-bottom: 0; }
 .archive .archive__item-title { font-size: 1.12em; margin: 0 0 .25em; }
 .archive .archive__item-title a { border-bottom: none !important; }
 .archive .archive__item-title a:hover { color: $accent; }
-.archive .page__meta { font-family: $sans-serif; font-size: .74em; color: $ink-3; margin: 0 0 .3em; }
 .archive .archive__item-excerpt { font-size: .95em; margin: .2em 0 0; color: $ink-2; }
 .archive .archive__item-excerpt p { margin: 0; }
-
-/* The footer now lives in the content column, so the body no longer reserves space for it */
-body { padding-bottom: 2em; }
 
 /* ==========================================================================
    Masthead: wordmark left, sections right, one hairline
@@ -224,13 +188,12 @@ body { padding-bottom: 2em; }
 /* Headings: short crimson bar instead of a full-width hairline */
 .page__title { border-bottom: none; padding-bottom: .15em; margin-bottom: 1em; }
 .page__title::after { content: ''; display: block; width: 56px; height: 2px; margin-top: .45em; background: $accent; }
-.page__content h2 { border-bottom: none; padding-bottom: 0; }
 .page__content h2::after { content: ''; display: block; width: 32px; height: 2px; margin-top: .35em; background: $accent; opacity: .85; }
 
 /* Rail: quiet portrait, neutral interest chips */
 .author__avatar { padding: 0; overflow: visible; }
 .author__avatar img { padding: 0 !important; border: 1px solid $rule !important; border-radius: 50% !important; overflow: hidden; box-shadow: 0 4px 14px rgba(0,0,0,.06); } /* overflow: hidden — the img also carries .author__avatar (overflow: visible), and replaced elements with visible overflow are no longer clipped by border-radius in Chrome/Safari */
-.author__bio { margin-top: .6em; }
+.author__bio { color: $ink-3; margin-top: .6em; }
 .author__bio .chip { display: inline-block; font-family: $sans-serif; font-size: .66em; font-weight: 500; letter-spacing: .02em; padding: .18em .6em; margin: 0 .3em .35em 0; border-radius: 3px; background: rgba($ink,.06); color: $ink-2; }
 .author__urls li a:hover, .author__urls li a:hover .author__urls-label { color: $accent !important; }
 
@@ -240,7 +203,7 @@ body { padding-bottom: 2em; }
 /* Research cards: neutral mounts */
 .feature__item .archive__item-teaser { background: $panel; border: 1px solid $rule-2; border-radius: 3px; padding: 8px; }
 .feature__item .archive__item-teaser img { border: 0 !important; padding: 0 !important; background: transparent !important; border-radius: 2px; }
-.feature__item .archive__item-title { color: $ink; }
+.feature__item .archive__item-title { font-size: 1.15em; margin-top: 0; color: $ink; }
 
 /* Center the Kinex wordmark beside its project description. */
 @include breakpoint($small) {
@@ -248,17 +211,6 @@ body { padding-bottom: 2em; }
   .feature__item--kinex .archive__item-teaser { margin-bottom: 0; }
 }
 
-/* Buttons: primary is filled */
-.btn--primary, .page__content .btn--primary { background: $accent !important; color: #fff !important; border-color: $accent !important; }
-.btn--primary:hover, .page__content .btn--primary:hover { background: darken($accent,8%) !important; border-color: darken($accent,8%) !important; }
-
-/* Footer */
-.page__footer.site-footer { border-top: 1px solid $rule-2; position: relative; padding-top: 1.2em; }
-.page__footer.site-footer::before { display: none; }
-
-/* CV tabs */
-.cv-tab.is-active { border-bottom-color: $accent; }
-.sponsor figcaption { color: $ink-2; }
 
 /* BibTeX copy button */
 .bib-code { position: relative; }
@@ -306,6 +258,24 @@ body { padding-bottom: 2em; }
 .responsive-video-container { position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; margin-bottom: 1em; }
 .responsive-video-container iframe, .responsive-video-container embed, .responsive-video-container object { position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0; }
 
+/* In-page links (Publications "Jump to") land below the fixed masthead */
+html { scroll-padding-top: 72px; scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+/* Image lightbox for gallery links (assets/js/main.js) */
+.lightbox { width: 100vw; height: 100vh; max-width: none; max-height: none; margin: 0; padding: 0; border: 0; background: transparent; }
+.lightbox[open] { display: flex; align-items: center; justify-content: center; }
+.lightbox::backdrop { background: rgba(10, 12, 11, .88); }
+.lightbox figure { display: block; margin: 0; text-align: center; }
+.lightbox img { display: block; width: auto; height: auto; max-width: 92vw; max-height: 84vh; margin: 0 auto; border: 0; cursor: zoom-out; }
+.lightbox figcaption { margin-top: .7em; color: #e6e9e7; font-family: $sans-serif; font-size: .8em; }
+.lightbox__btn { position: fixed; appearance: none; background: transparent; border: 0; padding: .15em .45em; color: #fff; font-family: $sans-serif; font-size: 2.4em; line-height: 1; cursor: pointer; opacity: .75; }
+.lightbox__btn:hover, .lightbox__btn:focus-visible { opacity: 1; }
+.lightbox__prev { left: .2em; top: 50%; transform: translateY(-50%); }
+.lightbox__next { right: .2em; top: 50%; transform: translateY(-50%); }
+.lightbox__close { top: .25em; right: .3em; }
+.lightbox--single .lightbox__prev, .lightbox--single .lightbox__next { display: none; }
+
 /* Skip link: off-screen until focused */
 .skip-link { position: absolute; top: -100px; left: 1em; z-index: 100; padding: .5em 1em; background: $panel; color: $accent; border: 1px solid $rule; border-radius: 3px; font-family: $sans-serif; font-size: .85em; }
 .skip-link:focus { top: 1em; }
@@ -314,7 +284,6 @@ body { padding-bottom: 2em; }
 /* Utilities that replace former inline styles */
 .indent { margin-left: 20px; }
 .u-capitalize { text-transform: capitalize; }
-.page__citation { font-size: smaller; }
 
 /* Misc: classic CS & robotics books search (data from leelening.github.io/books) */
 .books { margin: 0 0 3em; }

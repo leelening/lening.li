@@ -3,8 +3,6 @@ layout: single
 permalink: /research/game/
 title: Formal Methods and Game Theory for Cyber-Physical Security
 description: Hypergame-theoretic framework for synthesizing deceptive strategies in adversarial environments, with applications to security in cyber-physical systems.
-header:
-  teaser: teasers/game.svg
 ---
 
 In an adversarial environment, information — and the lack of it — is decisive for strategic decision-making. We developed a class of **hypergames on graphs** to model the interaction between an intelligent robot and its adversary when the task is given in temporal logic and the two players hold asymmetric information.

@@ -9,15 +9,4 @@
     {% if sc.google_scholar_id %}<a class="scholar-metric__gs" href="https://scholar.google.com/citations?user={{ sc.google_scholar_id }}" rel="noopener"><i class="ai ai-google-scholar" aria-hidden="true"></i> Google Scholar profile</a>{% endif %}
   </div>
 </div>
-<script>
-(function () {
-  var box = document.querySelector('.scholar-metrics'); if (!box || !box.getAttribute('data-s2')) return;
-  var url = 'https://api.semanticscholar.org/graph/v1/author/' + box.getAttribute('data-s2') + '?fields=citationCount,hIndex,paperCount';
-  fetch(url).then(function (r) { return r.ok ? r.json() : null; }).then(function (d) {
-    if (!d) return;
-    box.querySelectorAll('.scholar-metric__n').forEach(function (el) { var k = el.getAttribute('data-k'); if (d[k] != null) el.textContent = d[k].toLocaleString(); });
-    var asof = box.querySelector('.scholar-metric__asof'); if (asof) asof.textContent = ' · live';
-  }).catch(function () {});
-})();
-</script>
 {% endif %}

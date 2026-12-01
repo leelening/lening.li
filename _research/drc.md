@@ -3,8 +3,6 @@ layout: single
 permalink: /research/drc/
 title: DARPA Robotics Challenge
 description: Arm-manipulation motion planning and human-robot interaction for Team WPI-CMU’s Atlas humanoid in the DARPA Robotics Challenge.
-header:
-  teaser: teasers/drc.jpg
 gallery:
   - url: drc/atlas-lab.jpg
     image_path: drc/atlas-lab-th.jpg

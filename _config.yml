@@ -3,12 +3,9 @@ locale                   : "en-US"
 title                    : "Lening Li"
 title_separator          : "-"
 name                     : "Lening Li"
-tagline                  : "Co-founder · Roboticist · MBA Candidate"
 description              : "Lening Li (郦乐宁): co-founder building physical AI in stealth, robotics Ph.D., researcher at Yale & Harvard, and CMU Tepper MBA candidate."
 url                      : "https://lening.li"
 baseurl                  : ""
-repository               : "leelening/lening.li"
-github_username          : leelening
 twitter_username         : LeeLening
 
 # Google Analytics 4; loaded only in production builds.
@@ -29,11 +26,6 @@ author:
 
 # Site settings
 og_image                 : "profile.jpg"   # default social-preview image (in /images/)
-teaser                   :
-breadcrumbs              : false
-words_per_minute         : 160
-future                   : true
-read_more                : "disabled"
 
 # Reading files
 include:
@@ -51,17 +43,11 @@ exclude:
   - README.md
   - Dockerfile
   - docker-compose.yml
-  - assets/js/_main.js
-  - assets/js/plugins
-  - assets/js/vendor
   - node_modules
   - vendor
-keep_files:
-  - .git
 
 # Conversion
 markdown: kramdown
-highlighter: rouge
 excerpt_separator: "\n\n"
 kramdown:
   input: GFM
@@ -71,7 +57,6 @@ kramdown:
   entity_output: as_char
   toc_levels: 1..6
   smart_quotes: lsquo,rsquo,ldquo,rdquo
-  enable_coderay: false
 
 collections:
   research:
@@ -97,7 +82,6 @@ defaults:
     values:
       layout: single
       author_profile: true
-      show_date: false
 
 sass:
   sass_dir: _sass
@@ -106,9 +90,7 @@ sass:
 timezone: America/New_York
 
 plugins:
-  - jemoji
   - jekyll-sitemap
-  - jekyll-seo-tag
   - jekyll/scholar
 
 compress_html:
@@ -129,7 +111,4 @@ scholar:
   bibliography_template: bib
   replace_strings: true
   join_strings:    true
-  details_dir:    bibliography
-  details_layout: bibtex.html
-  details_link:   Details
   query: "@*"

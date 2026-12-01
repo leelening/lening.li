@@ -26,31 +26,3 @@ excerpt: "Curriculum vitae and one-page resume of Lening Li (English and Chinese
 </div>
 
 <p class="cv-note">Compiled at deploy time from the LaTeX source in <a href="https://github.com/leelening/curriculum_vitae">curriculum_vitae</a>, so it is always the latest version.</p>
-
-<script>
-(function () {
-  var tabs = document.querySelectorAll('.cv-tab');
-  var viewer = document.getElementById('cv-viewer');
-  var dl = document.getElementById('cv-download');
-  var fb = document.getElementById('cv-fallback');
-  function show(tab) {
-    tabs.forEach(function (t) { t.classList.remove('is-active'); t.setAttribute('aria-selected', 'false'); t.setAttribute('tabindex', '-1'); });
-    tab.classList.add('is-active'); tab.setAttribute('aria-selected', 'true'); tab.setAttribute('tabindex', '0');
-    document.getElementById('cv-panel').setAttribute('aria-labelledby', tab.id);
-    var src = tab.getAttribute('data-src');
-    /* <object> does not reliably reload on data change; swap the node */
-    var fresh = viewer.cloneNode(true); fresh.setAttribute('data', src); viewer.parentNode.replaceChild(fresh, viewer); viewer = fresh;
-    fb = document.getElementById('cv-fallback'); fb.href = src;
-    dl.href = src; dl.setAttribute('download', tab.getAttribute('data-name'));
-    try { history.replaceState(null, '', '#' + (src.indexOf('Chinese') > -1 ? 'zh' : src.indexOf('Resume') > -1 ? 'resume' : 'en')); } catch (e) {}
-  }
-  tabs.forEach(function (t, i) {
-    t.addEventListener('click', function () { show(t); });
-    t.addEventListener('keydown', function (e) {
-      var next = e.key === 'ArrowRight' ? (i + 1) % tabs.length : e.key === 'ArrowLeft' ? (i - 1 + tabs.length) % tabs.length : e.key === 'Home' ? 0 : e.key === 'End' ? tabs.length - 1 : -1;
-      if (next < 0) return; e.preventDefault(); show(tabs[next]); tabs[next].focus();
-    });
-  });
-  if (location.hash === '#resume') show(tabs[1]); else if (location.hash === '#zh') show(tabs[2]);
-})();
-</script>

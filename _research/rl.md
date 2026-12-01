@@ -3,8 +3,6 @@ layout: single
 permalink: /research/rl/
 title: Learning-based Planning with Temporal Logic Constraints
 description: Model-free reinforcement learning for stochastic planning under temporal logic constraints, using PCTL chance constraints and topological approximate dynamic programming.
-header:
-  teaser: teasers/rl.svg
 gallery:
   - url: rl/value_surf.png
     image_path: rl/value_surf.png

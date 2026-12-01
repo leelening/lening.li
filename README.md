@@ -14,6 +14,7 @@ GitHub Pages by the workflow in `.github/workflows/jekyll.yml`.
 | `_data/navigation.yml` | Sidebar / mobile navigation |
 | `_includes/`, `_layouts/`, `_sass/`, `assets/js` | Theme — derived from [Academic Pages](https://github.com/academicpages/academicpages.github.io) / [Minimal Mistakes](https://mmistakes.github.io/minimal-mistakes/), with the editorial rail layout from [runyu-cathy-zhang.github.io](https://github.com/dianyu420376/runyu-cathy-zhang.github.io) |
 | `_sass/_custom.scss` | Site-specific styles (buttons, updates grid, funding logos, bibliography) |
+| `assets/js/main.js` | Site behaviour in plain JavaScript, no build step: menu overflow, sidebar contact toggle, gallery lightbox, BibTeX copy, CV tabs, live citation counts. `assets/js/books.js` runs the Misc page's book search |
 | `_sass/_variables.scss` | Colours and type — change the palette here |
 | `images/` | Profile photo, favicons, project teasers (theme includes resolve images under `/images/`) |
 | `assets/diagrams/`, `assets/logos/` | Research diagrams (SVG) and funding-agency logos |

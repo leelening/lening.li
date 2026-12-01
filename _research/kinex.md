@@ -4,8 +4,6 @@ permalink: /research/kinex/
 title: "Kinex: One Agent for Any Robot"
 description: "A robotics harness that connects coding agents to real hardware and simulators through skills, tools, and devices, including ROS 2 integration."
 excerpt: "A robotics harness that connects coding agents to real hardware and simulators through skills, tools, and devices, including ROS 2 integration."
-header:
-  teaser: teasers/kinex.svg
 ---
 
 **Kinex connects coding agents to robots.** Describe the hardware and the task in plain language; the agent can write and run code, observe the environment, and coordinate robot devices to carry out the task. It works with **real hardware**, **simulation**, and **ROS 2**.

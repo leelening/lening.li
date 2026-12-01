@@ -3,8 +3,6 @@ layout: single
 permalink: /research/anytime/
 title: Anytime Planning via Function Approximation and Importance Sampling
 description: Scalable anytime motion planning using function approximation and importance sampling, with support for parallel and cloud-accelerated computation.
-header:
-  teaser: teasers/anytime.jpg
 ---
 
 Motion planning for nonlinear robotic systems is computationally intractable in general (PSPACE-hard), so approximate schemes — discretization-based (A\*) and sampling-based (RRT\*) — dominate practice. We explore a third approach: **function approximation**, which transforms planning in the state space into planning in a low-dimensional **parameter space** of policy function approximators.
