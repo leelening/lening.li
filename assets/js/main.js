@@ -183,6 +183,7 @@
       /* <object> does not reliably reload when its data changes, so swap the node */
       var fresh = viewer.cloneNode(true);
       fresh.setAttribute('data', src);
+      fresh.setAttribute('aria-label', tab.textContent.trim() + ' (PDF)');
       viewer.parentNode.replaceChild(fresh, viewer);
       viewer = fresh;
       var fallback = document.getElementById('cv-fallback');
