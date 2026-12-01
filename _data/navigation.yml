@@ -3,6 +3,8 @@ main:
     url: /
   - title: "Experience"
     url: /experience/
+  - title: "Education"
+    url: /education/
   - title: "CV"
     url: /cv/
   - title: "Research"
