@@ -50,22 +50,6 @@ I built multi-agent path-planning and coordination algorithms in C++ for concurr
 On the pick team, I led the unknown-SKU effort, enabling robots to grasp previously unseen products (ROS, C++, Python). I reduced communication and end-to-end system latency by reworking the inter-process communication and execution pipelines.
 </div>
 
-## Rudolph Technologies
-<div class="indent" markdown="1">
-**Software Engineer Intern**<br>
-*Tewksbury, MA, USA | Jun 2015 – Jan 2016*
-
-I built an automated migration tool that consolidated several legacy codebases onto one platform, and improved the accuracy of wafer-defect data through algorithmic changes to the collection and analysis pipelines.
-</div>
-
-## Neusoft
-<div class="indent" markdown="1">
-**Software Engineer Intern**<br>
-*China | Jul 2013 – Aug 2013*
-
-I developed a map-management system with efficient insert, delete, and update operations over geographic datasets.
-</div>
-
 ## Technical Skills
 
 - **Core:** Robotics, C++, Motion Planning, Reinforcement Learning, Optimal Control.
