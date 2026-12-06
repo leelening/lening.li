@@ -15,6 +15,9 @@ Recent Updates
 ----
 
 <div class="updates">
+  <span class="updates__date">Dec 2026</span>
+  <span><span aria-hidden="true">🤖</span> Introducing <a href="https://springphy-ai.github.io/ftc-sim/">FTC Simulator</a>: an open-source physics simulator that runs FIRST Tech Challenge teams' real robot code, unchanged, on the 2026–27 BIOBUZZ field, so the same code then goes straight to the robot. <a href="https://github.com/Springphy-AI/ftc-sim">Available now on GitHub</a>.</span>
+
   <span class="updates__date">Oct 2026</span>
   <span><span aria-hidden="true">💼</span> Started a new chapter as co-founder of a startup in stealth, building technology to connect AI agents with the physical world.</span>
 
