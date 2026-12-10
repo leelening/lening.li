@@ -16,6 +16,9 @@ Recent Updates
 
 <div class="updates">
   <span class="updates__date">Dec 2026</span>
+  <span><span aria-hidden="true">🤝</span> Joined Northeastern University's <a href="https://vmn.sites.northeastern.edu">McCarthy(s) Venture Mentoring Network</a> as a mentor to startups founded by Northeastern students, faculty, and alumni.</span>
+
+  <span class="updates__date">Dec 2026</span>
   <span><span aria-hidden="true">🤖</span> <a href="{{ '/research/kinex/' | relative_url }}">Kinex</a> v1.2.0 adds self-improvement: agents practice tasks in simulation, and what works becomes a shared library of tools and skills. On RoboCasa, the library took a fresh agent in unseen kitchens from 41% to 82% success. See the <a href="https://github.com/stacx-lab/kinex/releases/tag/v1.2.0">release notes</a> and the <a href="https://arxiv.org/abs/2612.12448">technical report on arXiv</a>.</span>
 
   <span class="updates__date">Dec 2026</span>

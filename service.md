@@ -3,7 +3,7 @@ layout: single
 permalink: /service/
 title: Service
 author_profile: true
-excerpt: "Academic service, leadership and honors of Lening Li: journal and conference reviewing, WPI Graduate Student Government presidency, memberships and awards."
+excerpt: "Academic service, leadership and honors of Lening Li: journal and conference reviewing, startup mentoring at Northeastern, WPI Graduate Student Government presidency, memberships and awards."
 ---
 
 ## Academic service
@@ -34,6 +34,10 @@ excerpt: "Academic service, leadership and honors of Lening Li: journal and conf
 - Alpha Chapter of Rho Beta Epsilon (robotics honor society), WPI
 
 ## Leadership
+
+**Mentor, [McCarthy(s) Venture Mentoring Network](https://vmn.sites.northeastern.edu), Northeastern University** — *Dec 2026 – Present*
+
+- Advise startups founded by Northeastern students, faculty, and alumni.
 
 **Committee Member, Wayland Youth Advisory Committee** — *Sep 2024 – Present*
 
