@@ -16,7 +16,10 @@ Recent Updates
 
 <div class="updates">
   <span class="updates__date">Dec 2026</span>
-  <span><span aria-hidden="true">🤖</span> Introducing <a href="https://springphy-ai.github.io/ftc-sim/">FTC Simulator</a>: an open-source physics simulator that runs FIRST Tech Challenge teams' real robot code, unchanged, on the 2026–27 BIOBUZZ field, so the same code then goes straight to the robot. <a href="https://github.com/Springphy-AI/ftc-sim">Available now on GitHub</a>.</span>
+  <span><span aria-hidden="true">🤖</span> <a href="{{ '/research/kinex/' | relative_url }}">Kinex</a> v1.2.0 adds self-improvement: agents practice tasks in simulation, and what works becomes a shared library of tools and skills. On RoboCasa, the library took a fresh agent in unseen kitchens from 41% to 82% success. See the <a href="https://github.com/stacx-lab/kinex/releases/tag/v1.2.0">release notes</a> and the <a href="https://arxiv.org/abs/2612.12448">technical report on arXiv</a>.</span>
+
+  <span class="updates__date">Dec 2026</span>
+  <span><span aria-hidden="true">🤖</span> Introducing <a href="https://springphy-ai.github.io/ftc-sim/">FTC Simulator</a>: an open-source physics simulator that runs FIRST Tech Challenge teams' real robot code, unchanged, on the 2026–27 BIOBUZZ field, so the same code then goes straight to the robot. <a href="https://github.com/Springphy-AI/ftc-sim">Available now on GitHub</a>, with a <a href="https://arxiv.org/abs/2612.00691">technical report on arXiv</a>.</span>
 
   <span class="updates__date">Oct 2026</span>
   <span><span aria-hidden="true">💼</span> Started a new chapter as co-founder of a startup in stealth, building technology to connect AI agents with the physical world.</span>
@@ -27,6 +30,11 @@ Recent Updates
   <span class="updates__date">Oct 2026</span>
   <span><span aria-hidden="true">💼</span> Joined <a href="https://www.yale.edu/">Yale University</a> as a Research Affiliate.</span>
 
+</div>
+
+<details class="updates-earlier">
+  <summary>Earlier updates</summary>
+  <div class="updates">
   <span class="updates__date">Dec 2025</span>
   <span><span aria-hidden="true">💼</span> Joined <a href="https://www.harvard.edu/">Harvard University</a> as a Robotic Lab Advisor in Prof. <a href="https://nali.seas.harvard.edu/">Na Li</a>'s group.</span>
 
@@ -36,11 +44,6 @@ Recent Updates
   <span class="updates__date">May 2025</span>
   <span><span aria-hidden="true">🏆</span> Team 10102Z (<a href="https://www.vincisteam.com">Vinci STEAM</a>), which I coach, won the Middle School World Championship at VEX Worlds 2025 in Dallas.</span>
 
-</div>
-
-<details class="updates-earlier">
-  <summary>Earlier updates</summary>
-  <div class="updates">
   <span class="updates__date">Apr 2023</span>
   <span><span aria-hidden="true">🎉</span> Our paper <a href="https://arxiv.org/abs/2304.11641">Probabilistic Planning with Prioritized Preferences over Temporal Logic Objectives</a> was accepted to IJCAI 2023 (acceptance rate ~15%).</span>
 

@@ -7,7 +7,7 @@ excerpt: "Publications by Lening Li — conference and journal papers on tempora
 
 {% include scholar-metrics.html %}
 
-Jump to: [Conferences](#conferences) · [Journals](#journals) · [Preprints](#draft) · [Book chapters](#book) · [Theses](#thesis)
+Jump to: [Conferences](#conferences) · [Journals](#journals) · [Preprints](#draft) · [Technical reports](#reports) · [Book chapters](#book) · [Theses](#thesis)
 
 ## Conferences
 {: .pub-section .pub-conf}
@@ -23,6 +23,11 @@ Jump to: [Conferences](#conferences) · [Journals](#journals) · [Preprints](#dr
 {: #draft .pub-section .pub-preprint}
 
 {% bibliography -q @preprint %}
+
+## Technical reports
+{: #reports .pub-section .pub-report}
+
+{% bibliography -q @techreport %}
 
 ## Book chapters
 {: #book .pub-section .pub-book}
