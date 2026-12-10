@@ -6,10 +6,10 @@ excerpt: "Lening Li (郦乐宁): co-founder building physical AI in stealth, rob
 author_profile: true
 ---
 
-I am a **co-founder of a startup in stealth**, building **physical AI** that connects AI agents with robots, scientific instruments, and other connected devices. I am also a **Research Affiliate at Yale University**, a **Robotic Lab Advisor at Harvard University**, and an **MBA candidate at Carnegie Mellon University’s Tepper School of Business** (expected **May 2028**).
+I am a **co-founder** of a stealth startup in **physical AI**, connecting AI agents to any physical device. I also collaborate with Prof. [Na Li](https://nali.seas.harvard.edu/) as a **Research Affiliate** at [Yale University](https://www.yale.edu/) and a **Robotic Lab Advisor** at [Harvard University](https://www.harvard.edu/). Previously, I spent nearly five years building production robotics software at [Berkshire Grey](https://www.berkshiregrey.com/) and [Symbotic](https://www.symbotic.com/).
 {: .lede}
 
-I earned my **Ph.D. in Robotics Engineering** from **Worcester Polytechnic Institute (WPI)** in 2022, advised by Prof. [Jie Fu](https://fujie.ece.ufl.edu/). My research lies at the intersection of **reinforcement learning**, **stochastic optimal control**, **game theory**, and **formal methods**: giving robots high-level task specifications and returning policies with provable guarantees. I also hold M.S. degrees in Robotics Engineering and Computer Science from WPI (advised by Prof. [Michael A. Gennert](https://web.cs.wpi.edu/~michaelg/)), and a B.E. in Information Security alongside a B.A. in English Language and Literature from **Harbin Institute of Technology**.
+Building a company brings three disciplines together — **engineering rigor, a humanities perspective, and business judgment**. At [Harbin Institute of Technology](https://en.hit.edu.cn/), I paired a B.E. in Information Security with a B.A. in English Language and Literature. At [Worcester Polytechnic Institute](https://www.wpi.edu/), I earned an M.S. in Computer Science under Prof. [Michael A. Gennert](https://web.cs.wpi.edu/~michaelg/), and an M.S. and Ph.D. in Robotics Engineering under Prof. [Jie Fu](https://fujie.ece.ufl.edu/). I am now an **MBA candidate** at Carnegie Mellon’s [Tepper School of Business](https://www.cmu.edu/tepper/) (Class of 2028).
 
 Recent Updates
 ----
@@ -29,6 +29,9 @@ Recent Updates
 
   <span class="updates__date">Oct 2026</span>
   <span><span aria-hidden="true">💼</span> Joined <a href="https://www.yale.edu/">Yale University</a> as a Research Affiliate.</span>
+
+  <span class="updates__date">Oct 2026</span>
+  <span><span aria-hidden="true">🎤</span> Attended the <a href="https://2026.ieee-iros.org/">IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS 2026)</a> in Pittsburgh, PA.</span>
 
 </div>
 
