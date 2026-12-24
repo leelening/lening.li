@@ -7,7 +7,7 @@ excerpt: "Entrepreneurship, research, and industry experience of Lening Li: co-f
 
 ## Startup in Stealth
 <div class="indent" markdown="1">
-**Co-Founder**<br>
+**Head of Engineering (Co-founder)**<br>
 *Oct 2026 – Present*
 
 Building physical AI that connects AI agents with robots, scientific instruments, and other connected devices.
