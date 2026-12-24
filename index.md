@@ -2,11 +2,11 @@
 layout: single
 permalink: /
 title: "Lening Li (郦乐宁)"
-excerpt: "Lening Li (郦乐宁): co-founder building physical AI in stealth, robotics Ph.D., researcher at Yale & Harvard, and CMU Tepper MBA candidate."
+excerpt: "Lening Li (郦乐宁): co-founder building physical AI in stealth, robotics Ph.D., researcher at Yale, and CMU Tepper MBA candidate."
 author_profile: true
 ---
 
-I am a **co-founder** of a stealth startup in **physical AI**, connecting AI agents to any physical device. I also collaborate with Prof. [Na Li](https://nali.seas.harvard.edu/) as a **Research Affiliate** at [Yale University](https://www.yale.edu/) and a **Robotic Lab Advisor** at [Harvard University](https://www.harvard.edu/). Previously, I spent nearly five years building production robotics software at [Berkshire Grey](https://www.berkshiregrey.com/) and [Symbotic](https://www.symbotic.com/).
+I am a **co-founder** of a stealth startup in **physical AI**, connecting AI agents to any physical device. I also collaborate with Prof. [Na Li](https://nali.seas.harvard.edu/) as a **Research Affiliate** at [Yale University](https://www.yale.edu/), and was a **Robotic Lab Advisor** in her group at [Harvard University](https://www.harvard.edu/) (2025–2026). Previously, I spent nearly five years building production robotics software at [Berkshire Grey](https://www.berkshiregrey.com/) and [Symbotic](https://www.symbotic.com/).
 {: .lede}
 
 Building a company brings three disciplines together — **engineering rigor, a humanities perspective, and business judgment**. At [Harbin Institute of Technology](https://en.hit.edu.cn/), I paired a B.E. in Information Security with a B.A. in English Language and Literature. At [Worcester Polytechnic Institute](https://www.wpi.edu/), I earned an M.S. in Computer Science under Prof. [Michael A. Gennert](https://web.cs.wpi.edu/~michaelg/), and an M.S. and Ph.D. in Robotics Engineering under Prof. [Jie Fu](https://fujie.ece.ufl.edu/). I am now an **MBA candidate** at Carnegie Mellon’s [Tepper School of Business](https://www.cmu.edu/tepper/) (Class of 2028).

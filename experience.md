@@ -23,10 +23,10 @@ Research on agentic AI for robotics in collaboration with Prof. Na Li.
 
 ## Harvard University
 <div class="indent" markdown="1">
-**Robotic Lab Advisor**  
-*Allston, MA, USA | Dec 2025 – Present*
+**Robotic Lab Advisor**<br>
+*Allston, MA, USA | Dec 2025 – Dec 2026*
 
-I advise Prof. Na Li's group on robotics, large language models, and coding agents. I review algorithm designs, scope projects, and mentor students on evaluating learning-based planning and control through reproducible experiments.
+I advised Prof. Na Li's group on robotics, large language models, and coding agents. I reviewed algorithm designs, scoped projects, and mentored students on evaluating learning-based planning and control through reproducible experiments.
 </div>
 
 ## Symbotic
@@ -44,7 +44,7 @@ I built multi-agent path-planning and coordination algorithms in C++ for concurr
 
 ## Berkshire Grey
 <div class="indent" markdown="1">
-**Senior Software Engineer**  
+**Senior Software Engineer**<br>
 *Bedford, MA, USA | Oct 2021 – Aug 2022*
 
 On the pick team, I led the unknown-SKU effort, enabling robots to grasp previously unseen products (ROS, C++, Python). I reduced communication and end-to-end system latency by reworking the inter-process communication and execution pipelines.
